@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตัวแปลงหน่วยอัจฉริยะ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+    <div class="converter-container">
+        <h1>ตัวแปลงหน่วยอัจฉริยะ <i class="fas fa-magic"></i></h1>
+        
+        <div class="main-converter">
+            <div class="input-section">
+                <input type="number" id="inputValue" placeholder="ป้อนค่าที่ต้องการแปลง">
+                <span id="warningMessage" class="warning-message"></span>
+            </div>
+            
+            <div class="result-section">
+                <div id="result" class="result">ผลลัพธ์</div>
+            </div>
+            
+            <div class="conversion-group">
+                <div class="unit-select">
+                    <select id="fromUnit"></select>
+                </div>
+                <i class="fas fa-exchange-alt swap-icon"></i>
+                <div class="unit-select">
+                    <select id="toUnit"></select>
+                </div>
+                <button id="convertButton">แปลงหน่วย</button>
+            </div>
+        </div>
+
+        <div class="explanation-section">
+            <h3>วิธีการคำนวณ:</h3>
+            <div id="calculationExplanation" class="explanation">โปรดป้อนค่าและเลือกหน่วยเพื่อดูวิธีการคำนวณ</div>
+        </div>
+        
+        <div class="unit-type-section">
+            <h3>ประเภทหน่วย</h3>
+            <div class="unit-type-list">
+                <div class="unit-type active" data-type="ความยาว"><i class="fas fa-ruler-horizontal"></i> ความยาว</div>
+                <div class="unit-type" data-type="น้ำหนัก"><i class="fas fa-weight-hanging"></i> น้ำหนัก</div>
+                <div class="unit-type" data-type="อุณหภูมิ"><i class="fas fa-thermometer-half"></i> อุณหภูมิ</div>
+                <div class="unit-type" data-type="ปริมาตร"><i class="fas fa-cube"></i> ปริมาตร</div>
+                <div class="unit-type" data-type="เวลา"><i class="fas fa-clock"></i> เวลา</div>
+                <div class="unit-type" data-type="พื้นที่"><i class="fas fa-drafting-compass"></i> พื้นที่</div>
+            </div>
+        </div>
+
+        <div class="recent-conversions-section">
+            <h3>การแปลงล่าสุด</h3>
+            <div id="recentConversionsList" class="recent-list">
+                <p>ไม่มีการแปลงล่าสุด</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
